@@ -28,26 +28,22 @@
     <h1>Privacy Policy</h1>
     <p class="muted">Last updated: December 18, 2026</p>
 
-    <p>Barcode Scanner: Price Checker ("the app", "we", "us") scans product barcodes and shows you resale and retail prices. This policy explains what we collect, why, and the choices you have. The app requires no account and collects as little as possible.</p>
+    <p>Barcode Scanner: Price Checker ("the app", "we", "us") lets subscribers scan barcodes, search for products, compare prices, and estimate profit. This policy explains what we collect, why, and the choices you have. You do not need a separate app account. Apple manages your subscription.</p>
 
     <h2>Information we collect</h2>
     <ul>
-      <li><strong>Anonymous device identifier.</strong> The app generates a random identifier on your device. It is not linked to your name, email, or any other personal detail — we never ask for those. We use it to enforce the free daily scan limit and to associate your subscription with your device.</li>
-      <li><strong>Barcodes you scan.</strong> When you scan or type a barcode, it is sent to our server to look up the product and its prices. We store which barcodes a device has scanned so that rescanning an item you've already looked up doesn't count against your free scans.</li>
-      <li><strong>Purchase information.</strong> If you subscribe, our payment processors record your subscription status. Payment is handled entirely by Apple — we never see your card details.</li>
+      <li><strong>Device identifier.</strong> The app generates a random identifier and saves it in the device Keychain. It may persist after you reinstall the app. Our server and RevenueCat use it to check your subscription, including trial access.</li>
+      <li><strong>Barcodes and searches.</strong> The camera reads barcodes on your device. The app sends scanned or typed barcode numbers and product names you search for to our server, which queries product catalogs and listing services. Our server caches product information by barcode. Older versions also recorded scan counts and barcodes by device to enforce a daily allowance.</li>
+      <li><strong>Optional product photos.</strong> Barcode scanning does not send camera frames to our servers. If a barcode lookup fails and you choose photo identification, confirming the photo sends a resized image to our server. We forward it to OpenAI to identify the product and use the resulting product name to look up prices. Keep people and personal information out of your photo. You can cancel or search by name instead.</li>
+      <li><strong>Purchase information.</strong> Apple processes payments. RevenueCat and our server use subscription status to determine access. We do not receive your payment card details.</li>
     </ul>
-
-    <h2>What we do NOT collect</h2>
-    <ul>
-      <li><strong>Camera images.</strong> The camera is used only to read barcodes on your device. No photos or video are captured, stored, or uploaded — ever.</li>
-      <li><strong>Personal information.</strong> No accounts, no names, no email addresses, no contacts, no location.</li>
-    </ul>
-    <p>Your scan history (item names, images, and prices) is stored locally on your device and can be deleted by deleting entries or removing the app.</p>
+    <h2>Information on your device</h2>
+    <p>The app keeps search and scan results in local history. You can delete individual entries or remove the app to clear this history. Profit calculator inputs are processed on your device.</p>
 
     <h2>How we use information</h2>
     <ul>
       <li>To identify scanned products and return price information.</li>
-      <li>To enforce the free tier (5 scans per day per device) and unlock unlimited scanning for subscribers.</li>
+      <li>To verify an active subscription before a lookup.</li>
       <li>To maintain security, prevent abuse, and fix problems.</li>
     </ul>
     <p>We do <strong>not</strong> sell your information, and we do not show third-party advertising.</p>
@@ -55,15 +51,16 @@
     <h2>Service providers we share data with</h2>
     <p>We share the minimum data needed with vendors that operate the service on our behalf:</p>
     <ul>
-      <li><strong>Supabase</strong> — database hosting for the product catalog cache and scan counts.</li>
-      <li><strong>UPCitemdb</strong> — we query this product catalog to identify barcodes.</li>
+      <li><strong>Supabase</strong> — database hosting for the product catalog cache, subscription status and earlier usage records.</li>
+      <li><strong>UPCitemdb, Open Food Facts, Open Beauty Facts, Open Products Facts and Google</strong> help identify products from barcodes.</li>
+      <li><strong>OpenAI</strong> processes photos you choose to submit for identification. See <a href="https://platform.openai.com/docs/guides/your-data">OpenAI’s API data controls</a> for information about retention.</li>
       <li><strong>eBay</strong> — we query eBay's public listing data for market prices.</li>
       <li><strong>RevenueCat and Apple</strong> — subscription billing and entitlement management.</li>
       <li><strong>Render, GitHub Pages and Cloudflare</strong> — backend hosting, support and policy pages, and redirects from our former website.</li>
     </ul>
 
     <h2>Data retention and deletion</h2>
-    <p>Scan counts and the anonymous device identifier are kept only as long as needed to operate the service. To remove your data, delete the app and email us at <a href="mailto:thompson11897@gmail.com">thompson11897@gmail.com</a> with the Device ID shown in the app's Settings screen, and we will delete the records associated with it.</p>
+    <p>We keep device and subscription records only as long as needed to run the service. Our photo identification endpoint does not save the submitted image to our product database. Service providers may retain data according to their policies. To request deletion of server records, contact us at <a href="mailto:thompson11897@gmail.com">thompson11897@gmail.com</a> before deleting the app. The device ID prefix in Settings can help us locate your records. Deleting the app does not cancel an Apple subscription.</p>
 
     <h2>Children's privacy</h2>
     <p>The app is not directed at children under 13 and we do not knowingly collect personal information from them.</p>
